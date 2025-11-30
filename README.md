@@ -53,7 +53,4 @@ This project includes:
 - Automatic conversation loading
 - Real-time LLM responses with typing display
 
----
-
-## 📂 Folder Structure
 
