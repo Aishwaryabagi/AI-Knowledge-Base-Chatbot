@@ -16,15 +16,15 @@ This project includes:
 
 🧪 Tech Stack
 
-Backend-- API	FastAPI
-Frontend--	Streamlit
-LLM--	Google Gemini
-Embeddings--	HuggingFace Transformers
-RAG	--LangChain
-Vector-- DB	FAISS
-Database---	PostgreSQL
-Auth--	Simple username-based
-Deployment-- Render
+-Backend-- API	FastAPI
+-Frontend--	Streamlit
+-LLM--	Google Gemini
+-Embeddings--	HuggingFace Transformers
+-RAG	--LangChain
+-Vector-- DB	FAISS
+-Database---	PostgreSQL
+-Auth--	Simple username-based
+-Deployment-- Render
 
 ## ✨ Features
 
